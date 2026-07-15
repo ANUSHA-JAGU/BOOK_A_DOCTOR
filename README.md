@@ -157,6 +157,15 @@ appointy/
 └── .env             # Environment Variables
 ```
 
+
+# Book a Doctor App
+
+## 📄 Project Documentation
+https://drive.google.com/drive/folders/1OArRm_ROj075dvws7pm9m3uCRsh1dZfo?usp=drive_link
+
+## 🎥 Demo Video
+https://drive.google.com/drive/folders/1CnV6hr3oJKg61rL1Pub8ONX5RidtFBFJ?usp=drive_link
+
 ## 🤝 Contributing
 
 We welcome contributions! Please feel free to submit issues, fork the repository, and open pull requests.
